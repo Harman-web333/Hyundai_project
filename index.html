@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hyundai India</title>
+
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f8ff;
+            color: #17324d;
+        }
+
+
+     
+        header {
+            background-color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #dceaf6;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #1261a0;
+            text-decoration: none;
+        }
+
+        nav a {
+            color: #244b70;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 12px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #1261a0;
+        }
+
+
+      
+        .btn {
+            background-color: #1261a0;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #0b477c;
+            transform: translateY(-3px);
+        }
+
+
+    
+        .hero {
+            background-color: #1677c8;
+            color: white;
+            padding: 60px 40px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .hero-text {
+            width: 50%;
+            animation: fadeUp 1s;  
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .hero img {
+            width: 50%;
+            height: 320px;
+            object-fit: contain;
+            animation: float 3s infinite;   
+        }
+
+
+        
+        .cars {
+            padding: 50px 40px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .car-card {
+            background-color: white;
+            border: 1px solid #dceaf6;
+            border-radius: 10px;
+            padding: 15px;
+            width: 25%;
+            transition: 0.3s;
+            animation: fadeUp 1s;
+        }
+
+        .car-card:hover {
+            border-color: #1261a0;
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px #c8dced;
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+        }
+
+        .car-card h3 {
+            margin: 12px 0 8px 0;
+        }
+
+        .car-card p {
+            font-size: 14px;
+            color: #60758a;
+            line-height: 1.5;
+        }
+
+
+        
+        .section {
+            padding: 50px 40px;
+            background-color: white;
+            text-align: center;
+        }
+
+        .grey {
+            background-color: #f2f8ff;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .section p {
+            color: #60758a;
+            margin-bottom: 25px;
+        }
+
+
+      
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .feature {
+            background-color: white;
+            border: 1px solid #dceaf6;
+            border-radius: 8px;
+            padding: 20px;
+            width: 31%;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            transform: scale(1.03);
+            box-shadow: 0 5px 15px #c8dced;
+        }
+
+        .feature h3 {
+            margin-bottom: 8px;
+            color: #1261a0;
+        }
+
+        .feature p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+
+       
+        .specs {
+            width: 70%;
+            margin: auto;
+            background-color: white;
+            border: 1px solid #dceaf6;
+            border-radius: 10px;
+            padding: 10px 20px;
+        }
+
+        .spec-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 14px 0;
+            border-bottom: 1px solid #dceaf6;
+        }
+
+        .spec-row span {
+            color: #60758a;
+        }
+
+        .spec-row strong {
+            color: #1261a0;
+        }
+
+
+       
+        .gallery {
+            display: flex;
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 25%;
+            height: 160px;
+            object-fit: contain;
+            background-color: #eaf5ff;
+            border: 1px solid #dceaf6;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+
+       
+        .cta {
+            background-color: #1677c8;
+            color: white;
+            text-align: center;
+            padding: 50px 40px;
+        }
+
+        .cta h2 {
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            margin-bottom: 20px;
+        }
+
+        .white-btn {
+            background-color: white;
+            color: #1261a0;
+        }
+
+
+       
+        footer {
+            background-color: #0b3d91;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer p {
+            font-size: 13px;
+            margin: 6px;
+        }
+
+
+       
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes float {
+            0%   { transform: translateY(0); }
+            50%  { transform: translateY(-12px); }
+            100% { transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+  
+    <header id="home">
+        <a class="logo" href="#home">HYUNDAI</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#cars">Our Cars</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+
+        <a class="btn" href="#cars">Explore</a>
+    </header>
+
+
+   
+    <section class="hero" id="about">
+        <div class="hero-text">
+            <h1>Find Your Next Drive with Hyundai</h1>
+            <p>Looking for a car that suits your everyday needs? Take a look at Hyundai's range in India, from compact cars and sedans to spacious SUVs and electric models.</p>
+            <a class="btn" href="#cars">Explore Cars</a>
+        </div>
+
+        <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta.png" alt="Hyundai Creta">
+    </section>
+
+
+  
+    <section class="cars" id="cars">
+
+        <div class="car-card">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta.png" alt="Creta">
+            <h3>CRETA</h3>
+            <p>A mid-size SUV with petrol and diesel options, plus a cabin packed with useful features.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-venue.png" alt="Venue">
+            <h3>VENUE</h3>
+            <p>A compact SUV available with petrol and diesel engine options, depending on the variant.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/home-model-verna.png" alt="Verna">
+            <h3>VERNA</h3>
+            <p>A stylish sedan offered with both regular petrol and turbo-petrol engine options.</p>
+        </div>
+
+        <div class="car-card">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-alcazar.png" alt="Alcazar">
+            <h3>ALCAZAR</h3>
+            <p>A spacious SUV available with six- or seven-seat layouts and petrol or diesel engines.</p>
+        </div>
+
+    </section>
+
+
+    
+    <section class="section" id="features">
+        <h2>Hyundai Features</h2>
+        <p>The features listed here may be different depending on the model and variant.</p>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Connected Technology</h3>
+                <p>Selected models come with infotainment systems and connected features.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Safety Technology</h3>
+                <p>Safety features may include airbags, stability control and driver assistance.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Distinctive Design</h3>
+                <p>Hyundai models have their own styling with stylish lights and interiors.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Cabin Comfort</h3>
+                <p>You can find comfortable seats, climate control and extra cabin features.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Infotainment</h3>
+                <p>Supported models offer touchscreen displays and smartphone connection.</p>
+            </div>
+
+            <div class="feature">
+                <h3>Electric Mobility</h3>
+                <p>Hyundai also has electric models like the CRETA Electric and IONIQ 5.</p>
+            </div>
+        </div>
+    </section>
+
+
+    
+    <section class="section grey" id="specifications">
+        <h2>Hyundai CRETA: Engine and Key Details</h2>
+        <p>Here is a quick overview of the CRETA's engine options.</p>
+
+        <div class="specs">
+            <div class="spec-row"><span>Petrol Engine</span><strong>1.5L MPi Petrol</strong></div>
+            <div class="spec-row"><span>Turbo Petrol Engine</span><strong>1.5L Turbo GDi Petrol</strong></div>
+            <div class="spec-row"><span>Diesel Engine</span><strong>1.5L U2 CRDi Diesel</strong></div>
+            <div class="spec-row"><span>Transmission</span><strong>Manual / IVT / DCT / Automatic</strong></div>
+            <div class="spec-row"><span>Fuel Options</span><strong>Petrol / Diesel</strong></div>
+            <div class="spec-row"><span>Seating Capacity</span><strong>5 Seats</strong></div>
+            <div class="spec-row"><span>Vehicle Segment</span><strong>Mid-size SUV</strong></div>
+        </div>
+
+        <p style="margin-top: 15px; font-size: 12px;">This is a general overview. Please check the latest model details for exact information.</p>
+    </section>
+
+
+   
+    <section class="section" id="gallery">
+        <h2>A Look at Hyundai Cars</h2>
+        <p>A small gallery of some Hyundai models available in India.</p>
+
+        <div class="gallery">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/booking-open/homemodel-exter.png" alt="Exter">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-i20.png" alt="i20">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-ioniq5.jpg" alt="IONIQ 5">
+            <img src="https://www.hyundai.com/content/dam/hyundai/in/en/data/home/homemodel-creta-electric.jpg" alt="Creta Electric">
+        </div>
+    </section>
+
+
+    
+    <section class="cta">
+        <h2>Find a Hyundai That Suits You</h2>
+        <p>Have a look through the models and check the CRETA's basic engine details.</p>
+        <a class="btn white-btn" href="#cars">Explore Models</a>
+    </section>
+
+
+    
+    <footer id="contact">
+        <h3>HYUNDAI</h3>
+        <p>Progress for Humanity</p>
+        <p>© 2026 Hyundai India Showcase | University Project</p>
+        <p>This website was made as part of a university project to practise web design.</p>
+        <p>It is an independent student project and is not an official Hyundai Motor India website.</p>
+    </footer>
+
+</body>
+</html>
